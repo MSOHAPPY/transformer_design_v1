@@ -1,0 +1,20 @@
+{
+  "copper": {
+    "density_g_cm3": 8.9,
+    "resistivity_75c_ohm_mm2_m": 0.02135,
+    "temp_coeff_base_c": 234.5,
+    "ref_temp_c": 75.0,
+    "insulation_weight_coeff_flat": 17.0,
+    "insulation_weight_coeff_round": 44.0,
+    "oil_displacement_density_g_cm3": 4.5
+  },
+  "aluminum": {
+    "density_g_cm3": 2.7,
+    "resistivity_75c_ohm_mm2_m": 0.0358,
+    "temp_coeff_base_c": 228.0,
+    "ref_temp_c": 75.0,
+    "insulation_weight_coeff_flat": 56.0,
+    "insulation_weight_coeff_round": 145.0,
+    "oil_displacement_density_g_cm3": 1.85
+  }
+}

@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "transformer-design"
+version = "1.0.0"
+description = "Modular Python electromagnetic design & optimization engine for oil-immersed distribution transformers (refactored from V83 VBA/MDB)."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+optim = ["numpy", "scipy", "pymoo"]
+dev = ["pytest"]
